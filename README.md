@@ -1,4 +1,4 @@
-# ✈️ Travel Articles
+# Travel Articles
 
 A modern travel article management web app built with **React (Vite)**, **Tailwind CSS**, **Redux Toolkit**, and **@tanstack/react-query**, connected to a **API**.  
 This app allows users to **register & login**, manage **travel articles & categories**, and explore data with **pagination, modals, and image uploads**.
@@ -11,13 +11,13 @@ This app allows users to **register & login**, manage **travel articles & catego
 
 ---
 
-## ⚒️ Setup Instructions
+## Setup Instructions
 
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/wawanneutron/travel-datacakra
-cd travel-datacakra
+git clone https://github.com/wawanneutron/travel-articles.git
+cd travel-articles
 ```
 
 2. **Install dependencies:**
@@ -47,7 +47,7 @@ yarn dev
 
 ---
 
-## ✅ Features Implemented
+## Features Implemented
 
 - **Authentication** (Register & Login) with JWT
 - **Protected routes** using `ProtectedRoute`
@@ -65,7 +65,7 @@ yarn dev
 
 ---
 
-## 💡 Technical Decisions
+## Technical Decisions
 
 - **React + Vite** chosen for fast dev environment and modern DX.
 - **Tailwind CSS** for utility-first, responsive styling.
@@ -78,8 +78,8 @@ yarn dev
 
 ---
 
-## 📬 Contact
+## Contact
 
-- 📧 Email: hellowawansetiawan@gmail.com
-- 💬 WhatsApp: +62 877-3269-7337
-- 💼 LinkedIn: [linkedin.com/in/wawan-setiawan](https://www.linkedin.com/in/wawan-setiawan-84934a206/)
+- Email: hellowawansetiawan@gmail.com
+- WhatsApp: +62 877-3269-7337
+- LinkedIn: [linkedin.com/in/wawan-setiawan](https://www.linkedin.com/in/wawan-setiawan-84934a206/)
